@@ -1,6 +1,6 @@
 # Animation Baker — download assets
 
-Files for the **Animation Baker** Unreal Engine plugin by DOCKINI STUDIO.
+Files for the **Animation Baker** Unreal Engine plugin by dKINI.
 
 - **Documentation:** https://kyhbcave.github.io/animation-baker-assets/ (English) · [한국어](https://kyhbcave.github.io/animation-baker-assets/ko.html)
 

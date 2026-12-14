@@ -37,7 +37,7 @@ Animation Baker is an Unreal Editor tool that **imports motion from a reference 
 ## 4. Motion from video
 
 ### 4.1 Prepare the video engine (once)
-Open **Video import (영상 가져오기)** → **Prepare video engine (영상 엔진 준비)**. A dialog lists what will be downloaded and its licenses. On approval it installs into `%LOCALAPPDATA%\DOCKINI\AnimationBaker\VideoEngine-v3`:
+Open **Video import (영상 가져오기)** → **Prepare video engine (영상 엔진 준비)**. A dialog lists what will be downloaded and its licenses. After you approve the download, the plugin installs the components listed below. To find the default installation folder, open `%LOCALAPPDATA%` in File Explorer, search for `VideoEngine-v3` and select the folder whose parent is `AnimationBaker`.
 
 - Python packages (MediaPipe 0.10.21, OpenCV, NumPy, SciPy, …; pinned versions, binary wheels only)
 - MediaPipe Pose Landmarker Heavy model (Apache-2.0, SHA-256 verified)
@@ -151,7 +151,7 @@ Exporting a saved project with no unsaved edits also saves the export settings a
 | FFmpeg integrity check failed | The download was corrupted or blocked; prepare again. For an internal mirror set `ANIMATIONBAKER_FFMPEG_DIR` to a folder containing ffmpeg.exe and ffprobe.exe. |
 | Tracking switches person | Redraw the box at that frame to add a tracking guide. |
 | Bake fails with a foot target error | Adjust the floor height or disable grounding and inspect the pose. |
-| Cache grows | The **video engine** area of the video window shows the size of proxies + media index, analysis caches and job folders. **정리 (Clean)** removes everything except the open video; above the **cache limit** (default 20 GB) the least recently used videos are removed automatically, and job folders older than 7 days are deleted. You can also delete `%LOCALAPPDATA%\DOCKINI\AnimationBaker\VideoEngine-v3\cache` (rebuilt on demand). |
+| Cache grows | The **video engine** area of the video window shows the size of proxies + media index, analysis caches and job folders. **정리 (Clean)** removes everything except the open video; above the **cache limit** (default 20 GB) the least recently used videos are removed automatically, and job folders older than 7 days are deleted. You can also delete just the `cache` subfolder of the video engine folder (see §4.1). The plugin rebuilds it on demand. |
 | Move the runtime | Set the environment variable `ANIMATIONBAKER_RUNTIME_ROOT`. |
 
 ## 11. Data and privacy
